@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aman Pandey — Engineering Manager, Fullstack &amp; Distributed Systems</title>
+  <meta name="description" content="Aman Pandey: Engineering Manager with 12+ years in fullstack and distributed systems. Builder of YesPay, CleverPlay, Prasaran and WhySlow." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-frame">
+
+        <!-- Orange stage: brand, giant name, portrait, intro -->
+        <div class="hero-stage">
+          <a href="#top" class="brand">
+            <img class="avatar" src="assets/avatar.jpg" alt="" width="38" height="38" />
+            <span>Aman Pandey</span>
+          </a>
+
+          <h1 class="hero-name" aria-label="Aman Pandey">
+            <span class="hero-name-text">AMAN</span>
+            <span class="hero-role">Leader · Fullstack Developer · Distributed Systems</span>
+          </h1>
+
+          <div class="portrait">
+            <img src="assets/aman.svg" alt="Aman Pandey" onerror="this.style.display='none'" />
+          </div>
+
+          <div class="hero-bottom">
+            <div class="hero-actions">
+              <a class="pill-btn" href="#projects">View my work <span class="arrow">→</span></a>
+              <a class="text-link" href="https://www.linkedin.com/in/afficiona/" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a class="text-link" href="https://github.com/afficiona" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+            <p class="trust">13+ years of building professional and interactive software</p>
+            <ul class="hero-logos" aria-label="Companies worked at">
+              <li>PayPal</li>
+              <li>BrowserStack</li>
+              <li>Upstox</li>
+              <li>WazirX</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- White side card: nav, headline, résumé, links -->
+        <aside class="hero-card">
+          <nav class="card-nav" aria-label="Primary">
+            <a href="#projects">Work</a>
+            <a href="#journey">Journey</a>
+            <a href="#skills">Skills</a>
+          </nav>
+
+          <div class="card-intro">
+            <h2 class="card-headline">Hi, I'm <span class="accent-text">Aman Pandey</span>. I build <span class="accent-text">reliable, fast</span> and AI driven software systems.</h2>
+            <ul class="card-points mono">
+              <li>Scalable architecture</li>
+              <li>AI-first engineering delivery</li>
+              <li>Leading teams and innovations</li>
+              <li>Fullstack expertise</li>
+            </ul>
+          </div>
+
+          <div class="card-resume">
+            <p class="mono label">Résumé</p>
+            <div class="resume-box">
+              <p class="resume-name">Aman Pandey</p>
+              <p class="resume-role">Engineering Manager · Fullstack · PayPal, Autodesk</p>
+              <a class="resume-btn" href="assets/Aman_Pandey_Resume.pdf" download>
+                <span>Download CV</span>
+                <span class="resume-arrow">→</span>
+              </a>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+
+      <ul class="hero-stats">
+        <li><strong>13+</strong><span>Years in engineering</span></li>
+        <li><strong>4+</strong><span>years of Leadership experience</span></li>
+        <li><strong>60M+</strong><span>Users scale</span></li>
+        <li><strong>$200K</strong><span>Revenue systems</span></li>
+      </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="work-head">
+        <h2 class="work-title">Selected work<sup>(3)</sup></h2>
+        <div class="work-aside">
+          <p>Three products I built end to end: payments infrastructure, a game with a level editor, and a web performance analyser.</p>
+          <a class="text-link" href="https://github.com/afficiona" target="_blank" rel="noopener">All projects on GitHub</a>
+        </div>
+      </div>
+
+      <div class="work-list">
+        <article class="work-card">
+          <div class="work-info">
+            <div class="work-top"><span>01 / 03</span><span>Payments</span></div>
+            <h3 class="work-name">YesPay</h3>
+            <p class="work-desc">Payment orchestration and routing platform. Multi-PSP routing, circuit-breaker failover, an idempotent intent-to-refund lifecycle on Step Functions, a double-entry ledger on Aurora, and signed webhooks.</p>
+            <ul class="work-tags mono"><li>Payments</li><li>AWS</li><li>Step Functions</li></ul>
+            <p class="work-stack">API Gateway · Lambda · DynamoDB · EventBridge · Aurora · CDK</p>
+            <a class="work-link" href="https://yespay-black.vercel.app/" target="_blank" rel="noopener">Visit site ↗</a>
+          </div>
+          <div class="work-art work-art--shot">
+            <img class="shot-full" src="assets/work/yespay-panel.png" alt="YesPay: route every payment, fail over automatically, with PSP health and payments screens" />
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-info">
+            <div class="work-top"><span>02 / 03</span><span>Game</span></div>
+            <h3 class="work-name">CleverPlay</h3>
+            <p class="work-desc">A browser platformer where you build the traps and send the level to friends to beat. It pairs a Phaser 3 game engine with a React level editor in TypeScript. Levels are shared as links, and the game includes an animated landing page and sound effects synthesised with the Web Audio API.</p>
+            <ul class="work-tags mono"><li>Phaser 3</li><li>TypeScript</li><li>React</li><li>Level Editor</li><li>Vercel</li></ul>
+            <a class="work-link" href="https://cleverplay.vercel.app/" target="_blank" rel="noopener">Visit site ↗</a>
+          </div>
+          <div class="work-art work-art--image">
+            <img class="art-image" src="assets/work/cleverplay-hero.jpg" alt="CleverPlay: build traps, challenge friends" />
+          </div>
+        </article>
+
+        <article class="work-card" hidden>
+          <div class="work-info">
+            <div class="work-top"><span>03 / 04</span><span>Case study</span></div>
+            <h3 class="work-name">Prasaran</h3>
+            <p class="work-desc">Publish content to every connected platform at once, with an async publishing queue for fast delivery and OAuth2 platform connections.</p>
+            <ul class="work-tags mono"><li>Multi-platform publishing</li><li>OAuth2</li></ul>
+            <p class="work-stack">&ldquo;Publish Everywhere, All at Once&rdquo;</p>
+            <a class="work-link" href="https://prasaran.vercel.app/" target="_blank" rel="noopener">Visit site ↗</a>
+          </div>
+          <div class="work-art" style="--c1:#1f8a7a;--c2:#0a3d38">
+            <p class="work-art-name">Prasaran</p>
+            <p class="work-art-sub">Multi-platform publishing</p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-info">
+            <div class="work-top"><span>03 / 03</span><span>Page Tool</span></div>
+            <h3 class="work-name">WhySlow</h3>
+            <p class="work-desc">Analyses any public URL to find what slows a website down and explains how to fix each issue. Runs Lighthouse in real Chrome with mobile and network throttling, Core Web Vitals and ranked findings.</p>
+            <ul class="work-tags mono"><li>Web performance</li><li>Core Web Vitals</li></ul>
+            <p class="work-stack">Lighthouse · Chrome · Core Web Vitals</p>
+            <a class="work-link" href="https://whyslow.page/" target="_blank" rel="noopener">Visit site ↗</a>
+          </div>
+          <div class="work-art work-art--image" style="aspect-ratio: 4 / 3;">
+            <img class="art-image" src="assets/work/whyslow-hero.jpg" alt="WhySlow: find what's slowing your website down, with problems marked on a screenshot" />
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section id="journey" class="section">
+      <div class="section-head">
+        <h2 class="display">Journey</h2>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="mono when">Jun 2026 – Sep 2026</span>
+          <div>
+            <h3>Engineering Manager, Fullstack <em>· Autodesk</em></h3>
+            <p>Led a team of 7 fullstack engineers owning the Marketplace Portal end to end: technical direction, delivery planning and people management.</p>
+          </div>
+        </li>
+        <li>
+          <span class="mono when">Aug 2021 – Jun 2026</span>
+          <div>
+            <h3>Engineering Manager <em>· PayPal</em></h3>
+            <p>Scaled the team from 6 to 12 engineers with one departure in 3 years. Built the ACH-based Auto Reload feature end to end (70K adopters, $200K revenue). Cut a 2-day leadership reporting process to 30 minutes with ReportsPal. Owned technical strategy for PayPal Balance, Savings and Deposit Adaptor.</p>
+          </div>
+        </li>
+        <li>
+          <span class="mono when">Nov 2019 – Jul 2021</span>
+          <div>
+            <h3>Senior Fullstack Engineer <em>· Browserstack</em></h3>
+            <p>Built Speed Lab, a website performance analysis product, and Falcon, a network traffic monitoring and control app for automation testing. Owned platform reliability with Sentry.</p>
+          </div>
+        </li>
+        <li>
+          <span class="mono when">May 2018 – Nov 2019</span>
+          <div>
+            <h3>Senior Fullstack Engineer <em>· Upstox</em></h3>
+            <p>Shipped Trade Link for sharing trade orders, and the Sprouts mobile app interface for mutual fund advisors.</p>
+          </div>
+        </li>
+        <li>
+          <span class="mono when">Dec 2013 – Apr 2018</span>
+          <div>
+            <h3>PHP Developer <em>· Webly → Super.Jobs → Crowdfire → WazirX</em></h3>
+            <p>Started building CMS products and web apps for clients. Owned admin consoles and payment integrations through the Super.Jobs and Crowdfire merger, then became a founding engineer at WazirX, owning the beta trading platform and ledger portal.</p>
+          </div>
+        </li>
+        <li>
+          <span class="mono when">2009 – 2013</span>
+          <div>
+            <h3>B.E., Computer Science <em>· Mumbai University</em></h3>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head">
+        <h2 class="display">Skills</h2>
+      </div>
+      <div class="skills">
+        <div class="skill-block">
+          <h3>AI &amp; Agentic Engineering</h3>
+          <ul>
+            <li>MCP servers</li><li>AI agents</li><li>Claude Code</li>
+            <li>Spec-driven development</li><li>Prompt &amp; context engineering</li>
+          </ul>
+        </div>
+        <div class="skill-block">
+          <h3>Frontend</h3>
+          <ul>
+            <li>React</li><li>Next.js</li><li>Redux</li><li>React Native</li>
+            <li>JavaScript (ES6+)</li><li>HTML5 / CSS3 / SASS</li><li>Microfrontends</li><li>Mobile Development</li>
+          </ul>
+        </div>
+        <div class="skill-block">
+          <h3>Backend &amp; APIs</h3>
+          <ul>
+            <li>Node.js</li><li>Java</li><li>REST &amp; GraphQL</li>
+            <li>Microservices</li><li>Event-driven design</li><li>Idempotency &amp; failover</li>
+          </ul>
+        </div>
+        <div class="skill-block">
+          <h3>Cloud &amp; Data</h3>
+          <ul>
+            <li>AWS (Lambda, ECS/EKS, Step Functions)</li><li>DynamoDB · Aurora · PostgreSQL</li>
+            <li>EventBridge · SQS</li><li>Terraform · AWS CDK</li>
+            <li>Redis · Cassandra</li><li>Docker · Kubernetes</li>
+          </ul>
+        </div>
+        <div class="skill-block">
+          <h3>Identity &amp; Auth</h3>
+          <ul>
+            <li>OAuth 2.0</li><li>OpenID Connect</li><li>MFA</li><li>Multi-tenant auth</li>
+          </ul>
+        </div>
+        <div class="skill-block">
+          <h3>Practice &amp; Leadership</h3>
+          <ul>
+            <li>Testing (unit, integration, e2e)</li><li>Observability</li><li>CI/CD (Jenkins, Git)</li>
+            <li>Agile / Scrum</li><li>Experimentation (A/B, ramps)</li>
+            <li>Team scaling &amp; hiring</li><li>Cross-geo leadership</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Aman Pandey · Bengaluru, India</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
