@@ -4,10 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aman Pandey — Engineering Manager, Fullstack &amp; Distributed Systems</title>
-  <meta name="description" content="Aman Pandey: Engineering Manager with 12+ years in fullstack and distributed systems. Builder of YesPay, CleverPlay, Prasaran and WhySlow." />
+  <meta name="description" content="Aman Pandey: Engineering Manager with 13+ years in fullstack and distributed systems. Builder of YesPay, CleverPlay, Prasaran and WhySlow." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="https://unpkg.com/open-props" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -39,15 +41,18 @@
           <div class="hero-bottom">
             <div class="hero-actions">
               <a class="pill-btn" href="#projects">View my work <span class="arrow">→</span></a>
-              <a class="text-link" href="https://www.linkedin.com/in/afficiona/" target="_blank" rel="noopener">LinkedIn ↗</a>
-              <a class="text-link" href="https://github.com/afficiona" target="_blank" rel="noopener">GitHub ↗</a>
+              <div class="hero-links">
+                <a class="text-link" href="https://www.linkedin.com/in/afficiona/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                <a class="text-link" href="https://github.com/afficiona" target="_blank" rel="noopener">GitHub ↗</a>
+              </div>
             </div>
             <p class="trust">13+ years of building professional and interactive software</p>
             <ul class="hero-logos" aria-label="Companies worked at">
-              <li>PayPal</li>
-              <li>BrowserStack</li>
-              <li>Upstox</li>
-              <li>WazirX</li>
+              <li class="logo-paypal"><svg viewBox="0 0 24 24" role="img" aria-label="PayPal" focusable="false"><path fill="currentColor" d="M15.607 4.653H8.941L6.645 19.251H1.82L4.862 0h7.995c3.754 0 6.375 2.294 6.473 5.513-.648-.478-2.105-.86-3.722-.86m6.57 5.546c0 3.41-3.01 6.853-6.958 6.853h-2.493L11.595 24H6.74l1.845-11.538h3.592c4.208 0 7.346-3.634 7.153-6.949a5.24 5.24 0 0 1 2.848 4.686M9.653 5.546h6.408c.907 0 1.942.222 2.363.541-.195 2.741-2.655 5.483-6.441 5.483H8.714Z"/></svg></li>
+              <li class="logo-browserstack"><img src="assets/work/browserstack-color.png" alt="BrowserStack" /></li>
+              <li class="logo-upstox"><img src="assets/work/upstox-white.png" alt="Upstox" /></li>
+              <li class="logo-wazirx"><svg viewBox="0 0 24 24" role="img" aria-label="WazirX" focusable="false"><path fill="currentColor" d="M.965 21.964h21.924v-2.485H.965v2.485Zm6.752-3.81h15.195L24 6.343 7.717 18.155Zm9.384-8.704L5.205 18.072H1.93l6.045-9.814 3.858-6.22 5.269 7.412Zm-11.693.223L0 6.067l.994 10.762 4.414-7.156Z"/></svg></li>
+              <li class="logo-crowdfire"><img src="assets/work/crowdfire-white.png" alt="Crowdfire" /></li>
             </ul>
           </div>
         </div>
@@ -61,7 +66,7 @@
           </nav>
 
           <div class="card-intro">
-            <h2 class="card-headline">Hi, I'm <span class="accent-text">Aman Pandey</span>. I build <span class="accent-text">reliable, fast</span> and AI driven software systems.</h2>
+            <h2 class="card-headline">Hi, I'm <span class="accent-text">Aman Pandey</span>. I build <span class="accent-text">reliable, fast,</span> AI driven software systems.</h2>
             <ul class="card-points mono">
               <li>Scalable architecture</li>
               <li>AI-first engineering delivery</li>
@@ -75,7 +80,7 @@
             <div class="resume-box">
               <p class="resume-name">Aman Pandey</p>
               <p class="resume-role">Engineering Manager · Fullstack · PayPal, Autodesk</p>
-              <a class="resume-btn" href="assets/Aman_Pandey_Resume.pdf" download>
+              <a class="resume-btn" href="assets/Aman_Pandey_Resume.pdf" target="_blank" rel="noopener">
                 <span>Download CV</span>
                 <span class="resume-arrow">→</span>
               </a>
@@ -96,9 +101,9 @@
     <!-- PROJECTS -->
     <section id="projects" class="section">
       <div class="work-head">
-        <h2 class="work-title">Selected work<sup>(3)</sup></h2>
+        <h2 class="work-title">Selected work<sup>(4)</sup></h2>
         <div class="work-aside">
-          <p>Three products I built end to end: payments infrastructure, a game with a level editor, and a web performance analyser.</p>
+          <p>Four products I built end to end: payments infrastructure, a game with a level editor, a multi-platform publishing tool and a web performance analyser.</p>
           <a class="text-link" href="https://github.com/afficiona" target="_blank" rel="noopener">All projects on GitHub</a>
         </div>
       </div>
@@ -106,7 +111,7 @@
       <div class="work-list">
         <article class="work-card">
           <div class="work-info">
-            <div class="work-top"><span>01 / 03</span><span>Payments</span></div>
+            <div class="work-top"><span>01 / 04</span><span>Payments</span></div>
             <h3 class="work-name">YesPay</h3>
             <p class="work-desc">Payment orchestration and routing platform. Multi-PSP routing, circuit-breaker failover, an idempotent intent-to-refund lifecycle on Step Functions, a double-entry ledger on Aurora, and signed webhooks.</p>
             <ul class="work-tags mono"><li>Payments</li><li>AWS</li><li>Step Functions</li></ul>
@@ -120,7 +125,7 @@
 
         <article class="work-card">
           <div class="work-info">
-            <div class="work-top"><span>02 / 03</span><span>Game</span></div>
+            <div class="work-top"><span>02 / 04</span><span>Game</span></div>
             <h3 class="work-name">CleverPlay</h3>
             <p class="work-desc">A browser platformer where you build the traps and send the level to friends to beat. It pairs a Phaser 3 game engine with a React level editor in TypeScript. Levels are shared as links, and the game includes an animated landing page and sound effects synthesised with the Web Audio API.</p>
             <ul class="work-tags mono"><li>Phaser 3</li><li>TypeScript</li><li>React</li><li>Level Editor</li><li>Vercel</li></ul>
@@ -131,24 +136,23 @@
           </div>
         </article>
 
-        <article class="work-card" hidden>
+        <article class="work-card">
           <div class="work-info">
-            <div class="work-top"><span>03 / 04</span><span>Case study</span></div>
+            <div class="work-top"><span>03 / 04</span><span>Social Media</span></div>
             <h3 class="work-name">Prasaran</h3>
-            <p class="work-desc">Publish content to every connected platform at once, with an async publishing queue for fast delivery and OAuth2 platform connections.</p>
+            <p class="work-desc">A multi-platform publishing hub that lets users connect their accounts once and publish content to Manch, Adda, and Samooh from a single dashboard. It uses OAuth2 for secure platform connections, an async publishing queue with job tracking, and a publishing history view. The frontend is built with Next.js and Tailwind CSS and the backend with NestJS, with email and Google sign-in, an admin console, and signup notifications.</p>
             <ul class="work-tags mono"><li>Multi-platform publishing</li><li>OAuth2</li></ul>
             <p class="work-stack">&ldquo;Publish Everywhere, All at Once&rdquo;</p>
             <a class="work-link" href="https://prasaran.vercel.app/" target="_blank" rel="noopener">Visit site ↗</a>
           </div>
-          <div class="work-art" style="--c1:#1f8a7a;--c2:#0a3d38">
-            <p class="work-art-name">Prasaran</p>
-            <p class="work-art-sub">Multi-platform publishing</p>
+          <div class="work-art work-art--image" style="aspect-ratio: 4 / 3;">
+            <img class="art-image" src="assets/work/prasaran-hero.jpg" alt="Prasaran: one post, every platform, with async queue, OAuth and admin console" />
           </div>
         </article>
 
         <article class="work-card">
           <div class="work-info">
-            <div class="work-top"><span>03 / 03</span><span>Page Tool</span></div>
+            <div class="work-top"><span>04 / 04</span><span>Page Tool</span></div>
             <h3 class="work-name">WhySlow</h3>
             <p class="work-desc">Analyses any public URL to find what slows a website down and explains how to fix each issue. Runs Lighthouse in real Chrome with mobile and network throttling, Core Web Vitals and ranked findings.</p>
             <ul class="work-tags mono"><li>Web performance</li><li>Core Web Vitals</li></ul>

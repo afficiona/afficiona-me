@@ -27,7 +27,9 @@
   --gut: 16px;                       /* side padding, grows with breakpoints */
   --sec: 72px;                       /* vertical section padding */
   --radius: 18px;
-  --ease: cubic-bezier(.16, 1, .3, 1);
+  /* Open Props tokens (https://open-props.style) with the previous values as fallbacks */
+  --ease: var(--ease-out-5, cubic-bezier(.16, 1, .3, 1));
+  --shadow-card: var(--shadow-2, none);
 }
 
 @media (min-width: 640px)  { :root { --gut: 24px; --sec: 104px; } }
@@ -213,6 +215,11 @@ main {
   gap: 0.4rem 1.3rem;
   margin-top: 0.5rem;
 }
+.hero-logos li { display: flex; align-items: center; height: 2.85em; }
+.hero-logos li.logo-crowdfire img { display: block; height: 1.8em; width: auto; }
+.hero-logos li.logo-browserstack img { display: block; height: 2.55em; width: auto; }
+.hero-logos li.logo-upstox img { display: block; height: 1.95em; width: auto; }
+.hero-logos li.logo-paypal svg, .hero-logos li.logo-wazirx svg { display: block; width: auto; height: 1.8em; aspect-ratio: 1; fill: #fff; }
 .hero-logos li {
   font-family: var(--f-ui);
   font-weight: 800;
@@ -227,7 +234,7 @@ main {
   margin-top: 0.9rem;
   font-family: var(--f-ui);
   font-weight: 600;
-  font-size: clamp(0.95rem, 4cqi, 1.5rem);
+  font-size: clamp(0.8rem, 2.4cqi, 1.05rem);
   letter-spacing: 0.01em;
   line-height: 1.3;
 }
@@ -275,7 +282,7 @@ main {
   gap: 0.9rem 1.1rem;
 }
 .hero-actions .text-link { font-size: 0.92rem; text-underline-offset: 3px; }
-.hero-actions .text-link + .text-link { margin-left: -0.4rem; }
+.hero-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 1.1rem; }
 
 .pill-btn {
   display: inline-flex;
@@ -519,6 +526,7 @@ main {
   background: #fff;
   border: 1px solid var(--line);
   border-radius: 24px;
+  box-shadow: var(--shadow-card);
 }
 
 .work-info { display: flex; flex-direction: column; gap: 0.9rem; padding: 14px 10px 10px; }
@@ -845,4 +853,40 @@ main {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
   .btn, .work-link, .pillar, .pill-btn, .resume-btn { transition: none; }
+}
+
+/* =========================================================
+   MOBILE HERO (below 640px): photo left, links stacked right, full-width button at the bottom
+   ========================================================= */
+@media (max-width: 639px) {
+  .hero-name-text { font-size: 18cqi; }
+  .hero-role { font-size: 0.8rem; margin-top: 0.5rem; }
+
+  /* photo becomes the stage background on phones */
+  .portrait { display: none; }
+  .hero-stage {
+    background:
+      radial-gradient(circle at 62% 28%, #ff8a4c 0%, rgba(255, 106, 61, 0) 55%),
+      linear-gradient(160deg, #ff6a3d 0%, #ff4d1f 45%, #c93a14 100%);
+  }
+  /* faded photo layer so it sits quietly behind the text */
+  .hero-stage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: url("assets/aman.svg") 0 170px / 100% auto no-repeat;
+    opacity: 0.18;
+    pointer-events: none;
+  }
+  .hero-name { text-align: left; left: 18px; right: 18px; }
+
+  .hero-bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+  .hero-actions { display: contents; }
+  .hero-actions .pill-btn { grid-column: 1 / -1; order: 3; justify-content: space-between; }
+  .hero-links { grid-column: 1; grid-row: 1; order: 0; flex-direction: column; align-items: flex-start; justify-self: start; gap: 0.3rem; }
+  .hero-bottom .trust { grid-column: 1 / -1; }
+  .hero-logos { grid-column: 1 / -1; flex-wrap: nowrap; gap: 0; white-space: nowrap; }
+  .hero-logos li { font-size: 0.85rem; }
+  .hero-logos li + li::before { content: "·"; margin: 0 0.45rem; opacity: 0.8; }
 }
